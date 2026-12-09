@@ -1,0 +1,58 @@
+{
+ "/blog/tags/baking": {
+  "status": 301,
+  "location": "/blog/tags/baking/",
+  "title": null,
+  "lines": [],
+  "links": []
+ },
+ "/blog/tags/dessert": {
+  "status": 301,
+  "location": "/blog/tags/dessert/",
+  "title": null,
+  "lines": [],
+  "links": []
+ },
+ "/blog/tags/fermentation": {
+  "status": 301,
+  "location": "/blog/tags/fermentation/",
+  "title": null,
+  "lines": [],
+  "links": []
+ },
+ "/blog/tags/fire": {
+  "status": 301,
+  "location": "/blog/tags/fire/",
+  "title": null,
+  "lines": [],
+  "links": []
+ },
+ "/blog/tags/grain": {
+  "status": 301,
+  "location": "/blog/tags/grain/",
+  "title": null,
+  "lines": [],
+  "links": []
+ },
+ "/blog/tags/sandwich": {
+  "status": 301,
+  "location": "/blog/tags/sandwich/",
+  "title": null,
+  "lines": [],
+  "links": []
+ },
+ "/blog/tags/soda": {
+  "status": 301,
+  "location": "/blog/tags/soda/",
+  "title": null,
+  "lines": [],
+  "links": []
+ },
+ "/blog/tags/yeast": {
+  "status": 301,
+  "location": "/blog/tags/yeast/",
+  "title": null,
+  "lines": [],
+  "links": []
+ }
+}

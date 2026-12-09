@@ -1,0 +1,29 @@
+{
+ "zzzzzzzz": {
+  "status": 200,
+  "lines": [
+   "Search results",
+   "No results found"
+  ],
+  "items": [],
+  "title": "Wagtail demo bakery"
+ },
+ "": {
+  "status": 200,
+  "lines": [
+   "Search results",
+   "You didn’t search for anything!"
+  ],
+  "items": [],
+  "title": "Wagtail demo bakery"
+ },
+ "(no q)": {
+  "status": 200,
+  "lines": [
+   "Search results",
+   "You didn’t search for anything!"
+  ],
+  "items": [],
+  "title": "Wagtail demo bakery"
+ }
+}

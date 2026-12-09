@@ -1,0 +1,21 @@
+{
+ "before": 1,
+ "after": 2,
+ "mails_with_to_address": 1,
+ "saved_fields": [
+  "body",
+  "purpose",
+  "subject",
+  "your_email",
+  "your_name"
+ ],
+ "saved": {
+  "subject": "Hello",
+  "your_name": "Tester",
+  "your_email": "tester@example.com",
+  "purpose": "Question",
+  "body": "Please call me."
+ },
+ "after_no_to": 3,
+ "mails_without_to_address": 0
+}

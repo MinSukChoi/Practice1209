@@ -1,0 +1,13 @@
+{
+ "before": {
+  "chocolate": 2,
+  "london": 1,
+  "circus": 1
+ },
+ "after": {
+  "chocolate": 4,
+  "london": 1,
+  "circus": 1,
+  "newquery": 1
+ }
+}

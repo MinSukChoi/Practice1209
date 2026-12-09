@@ -1,0 +1,32 @@
+{
+ "/no-such-page/": {
+  "status": 404,
+  "location": null,
+  "title": "Wagtail demo bakery",
+  "lines": [
+   "Page not found",
+   "Sorry, this page could not be found."
+  ],
+  "links": []
+ },
+ "/breads/no-such-bread/": {
+  "status": 404,
+  "location": null,
+  "title": "Wagtail demo bakery",
+  "lines": [
+   "Page not found",
+   "Sorry, this page could not be found."
+  ],
+  "links": []
+ },
+ "/blog/tags/x/y/z/": {
+  "status": 404,
+  "location": null,
+  "title": "Wagtail demo bakery",
+  "lines": [
+   "Page not found",
+   "Sorry, this page could not be found."
+  ],
+  "links": []
+ }
+}

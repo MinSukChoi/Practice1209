@@ -1,0 +1,113 @@
+{
+ "/": {
+  "breadcrumb": [],
+  "footer": [
+   "Copyright",
+   "The Wagtail Bakery",
+   ", 2019. All rights reserved.",
+   "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+  ]
+ },
+ "/breads/": {
+  "breadcrumb": [
+   [
+    "Home",
+    "/"
+   ],
+   [
+    "Breads",
+    null
+   ]
+  ],
+  "footer": [
+   "Copyright",
+   "The Wagtail Bakery",
+   ", 2019. All rights reserved.",
+   "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+  ]
+ },
+ "/breads/anadama-bread/": {
+  "breadcrumb": [
+   [
+    "Home",
+    "/"
+   ],
+   [
+    "Breads",
+    "/breads/"
+   ],
+   [
+    "Anadama",
+    null
+   ]
+  ],
+  "footer": [
+   "Copyright",
+   "The Wagtail Bakery",
+   ", 2019. All rights reserved.",
+   "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+  ]
+ },
+ "/blog/wild-yeast/": {
+  "breadcrumb": [
+   [
+    "Home",
+    "/"
+   ],
+   [
+    "Blog",
+    "/blog/"
+   ],
+   [
+    "Tracking Wild Yeast",
+    null
+   ]
+  ],
+  "footer": [
+   "Copyright",
+   "The Wagtail Bakery",
+   ", 2019. All rights reserved.",
+   "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+  ]
+ },
+ "/locations/hofn/": {
+  "breadcrumb": [
+   [
+    "Home",
+    "/"
+   ],
+   [
+    "Locations",
+    "/locations/"
+   ],
+   [
+    "Höfn",
+    null
+   ]
+  ],
+  "footer": [
+   "Copyright",
+   "The Wagtail Bakery",
+   ", 2019. All rights reserved.",
+   "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+  ]
+ },
+ "/about/": {
+  "breadcrumb": [
+   [
+    "Home",
+    "/"
+   ],
+   [
+    "About",
+    null
+   ]
+  ],
+  "footer": [
+   "Copyright",
+   "The Wagtail Bakery",
+   ", 2019. All rights reserved.",
+   "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+  ]
+ }
+}

@@ -1,0 +1,373 @@
+{
+ "bread": {
+  "status": 200,
+  "lines": [
+   "Search results",
+   "You searched for “bread”",
+   "Bread",
+   "Bagel",
+   "Bread",
+   "Black bread",
+   "Blog post:",
+   "Bread and Circuses",
+   "Blog post:",
+   "The Great Icelandic Baking Show",
+   "Blog post:",
+   "The Joy of (Baking) Soda",
+   "Blog post:",
+   "The Greatest Thing Since Sliced Bread"
+  ],
+  "items": [
+   {
+    "label": "Bread Bagel",
+    "text": "Bagel",
+    "href": "/breads/bagel/",
+    "summary": "Bread Bagel"
+   },
+   {
+    "label": "Bread Black bread",
+    "text": "Black bread",
+    "href": "/breads/black-bread/",
+    "summary": "Bread Black bread"
+   },
+   {
+    "label": "Blog post: Bread and Circuses",
+    "text": "Bread and Circuses",
+    "href": "/blog/bread-circuses/",
+    "summary": "Blog post: Bread and Circuses"
+   },
+   {
+    "label": "Blog post: The Great Icelandic Baking Show",
+    "text": "The Great Icelandic Baking Show",
+    "href": "/blog/icelandic-baking/",
+    "summary": "Blog post: The Great Icelandic Baking Show"
+   },
+   {
+    "label": "Blog post: The Joy of (Baking) Soda",
+    "text": "The Joy of (Baking) Soda",
+    "href": "/blog/joy-baking-soda/",
+    "summary": "Blog post: The Joy of (Baking) Soda"
+   },
+   {
+    "label": "Blog post: The Greatest Thing Since Sliced Bread",
+    "text": "The Greatest Thing Since Sliced Bread",
+    "href": "/blog/sliced-bread/",
+    "summary": "Blog post: The Greatest Thing Since Sliced Bread"
+   }
+  ],
+  "title": "Wagtail demo bakery"
+ },
+ "baking": {
+  "status": 200,
+  "lines": [
+   "Search results",
+   "You searched for “baking”",
+   "Bread",
+   "Bammy",
+   "Blog post:",
+   "Tracking Wild Yeast",
+   "Blog post:",
+   "Bread and Circuses",
+   "Blog post:",
+   "The Great Icelandic Baking Show",
+   "Blog post:",
+   "The Joy of (Baking) Soda"
+  ],
+  "items": [
+   {
+    "label": "Bread Bammy",
+    "text": "Bammy",
+    "href": "/breads/bammy/",
+    "summary": "Bread Bammy"
+   },
+   {
+    "label": "Blog post: Tracking Wild Yeast",
+    "text": "Tracking Wild Yeast",
+    "href": "/blog/wild-yeast/",
+    "summary": "Blog post: Tracking Wild Yeast"
+   },
+   {
+    "label": "Blog post: Bread and Circuses",
+    "text": "Bread and Circuses",
+    "href": "/blog/bread-circuses/",
+    "summary": "Blog post: Bread and Circuses"
+   },
+   {
+    "label": "Blog post: The Great Icelandic Baking Show",
+    "text": "The Great Icelandic Baking Show",
+    "href": "/blog/icelandic-baking/",
+    "summary": "Blog post: The Great Icelandic Baking Show"
+   },
+   {
+    "label": "Blog post: The Joy of (Baking) Soda",
+    "text": "The Joy of (Baking) Soda",
+    "href": "/blog/joy-baking-soda/",
+    "summary": "Blog post: The Joy of (Baking) Soda"
+   }
+  ],
+  "title": "Wagtail demo bakery"
+ },
+ "yeast": {
+  "status": 200,
+  "lines": [
+   "Search results",
+   "You searched for “yeast”",
+   "Blog post:",
+   "Tracking Wild Yeast"
+  ],
+  "items": [
+   {
+    "label": "Blog post: Tracking Wild Yeast",
+    "text": "Tracking Wild Yeast",
+    "href": "/blog/wild-yeast/",
+    "summary": "Blog post: Tracking Wild Yeast"
+   }
+  ],
+  "title": "Wagtail demo bakery"
+ },
+ "Iceland": {
+  "status": 200,
+  "lines": [
+   "Search results",
+   "You searched for “Iceland”",
+   "Location:",
+   "Hof",
+   "Location:",
+   "Reykjavik",
+   "Location:",
+   "Vik",
+   "Location:",
+   "Selfoss",
+   "Location:",
+   "Höfn",
+   "Location:",
+   "Akranes",
+   "Blog post:",
+   "The Great Icelandic Baking Show"
+  ],
+  "items": [
+   {
+    "label": "Location: Hof",
+    "text": "Hof",
+    "href": "/locations/new-york/",
+    "summary": "Location: Hof"
+   },
+   {
+    "label": "Location: Reykjavik",
+    "text": "Reykjavik",
+    "href": "/locations/reykjavik/",
+    "summary": "Location: Reykjavik"
+   },
+   {
+    "label": "Location: Vik",
+    "text": "Vik",
+    "href": "/locations/london/",
+    "summary": "Location: Vik"
+   },
+   {
+    "label": "Location: Selfoss",
+    "text": "Selfoss",
+    "href": "/locations/wellington/",
+    "summary": "Location: Selfoss"
+   },
+   {
+    "label": "Location: Höfn",
+    "text": "Höfn",
+    "href": "/locations/hofn/",
+    "summary": "Location: Höfn"
+   },
+   {
+    "label": "Location: Akranes",
+    "text": "Akranes",
+    "href": "/locations/akranes/",
+    "summary": "Location: Akranes"
+   },
+   {
+    "label": "Blog post: The Great Icelandic Baking Show",
+    "text": "The Great Icelandic Baking Show",
+    "href": "/blog/icelandic-baking/",
+    "summary": "Blog post: The Great Icelandic Baking Show"
+   }
+  ],
+  "title": "Wagtail demo bakery"
+ },
+ "chocolate": {
+  "status": 200,
+  "lines": [
+   "Search results",
+   "You searched for “chocolate”",
+   "Location:",
+   "Hof",
+   "Location:",
+   "Reykjavik",
+   "Location:",
+   "Vik",
+   "Location:",
+   "Selfoss",
+   "Location:",
+   "Höfn",
+   "Location:",
+   "Akranes",
+   "Blog post:",
+   "Desserts with Benefits"
+  ],
+  "items": [
+   {
+    "label": "Location: Hof",
+    "text": "Hof",
+    "href": "/locations/new-york/",
+    "summary": "Location: Hof"
+   },
+   {
+    "label": "Location: Reykjavik",
+    "text": "Reykjavik",
+    "href": "/locations/reykjavik/",
+    "summary": "Location: Reykjavik"
+   },
+   {
+    "label": "Location: Vik",
+    "text": "Vik",
+    "href": "/locations/london/",
+    "summary": "Location: Vik"
+   },
+   {
+    "label": "Location: Selfoss",
+    "text": "Selfoss",
+    "href": "/locations/wellington/",
+    "summary": "Location: Selfoss"
+   },
+   {
+    "label": "Location: Höfn",
+    "text": "Höfn",
+    "href": "/locations/hofn/",
+    "summary": "Location: Höfn"
+   },
+   {
+    "label": "Location: Akranes",
+    "text": "Akranes",
+    "href": "/locations/akranes/",
+    "summary": "Location: Akranes"
+   },
+   {
+    "label": "Blog post: Desserts with Benefits",
+    "text": "Desserts with Benefits",
+    "href": "/blog/desserts-benefits/",
+    "summary": "Blog post: Desserts with Benefits"
+   }
+  ],
+  "title": "Wagtail demo bakery"
+ },
+ "london": {
+  "status": 200,
+  "lines": [
+   "Search results",
+   "No results found"
+  ],
+  "items": [],
+  "title": "Wagtail demo bakery"
+ },
+ "Reykjavik": {
+  "status": 200,
+  "lines": [
+   "Search results",
+   "You searched for “Reykjavik”",
+   "Location:",
+   "Reykjavik"
+  ],
+  "items": [
+   {
+    "label": "Location: Reykjavik",
+    "text": "Reykjavik",
+    "href": "/locations/reykjavik/",
+    "summary": "Location: Reykjavik"
+   }
+  ],
+  "title": "Wagtail demo bakery"
+ },
+ "Hofn": {
+  "status": 200,
+  "lines": [
+   "Search results",
+   "You searched for “Hofn”",
+   "Location:",
+   "Höfn"
+  ],
+  "items": [
+   {
+    "label": "Location: Höfn",
+    "text": "Höfn",
+    "href": "/locations/hofn/",
+    "summary": "Location: Höfn"
+   }
+  ],
+  "title": "Wagtail demo bakery"
+ },
+ "flour": {
+  "status": 200,
+  "lines": [
+   "Search results",
+   "You searched for “flour”",
+   "Blog post:",
+   "The Greatest Thing Since Sliced Bread"
+  ],
+  "items": [
+   {
+    "label": "Blog post: The Greatest Thing Since Sliced Bread",
+    "text": "The Greatest Thing Since Sliced Bread",
+    "href": "/blog/sliced-bread/",
+    "summary": "Blog post: The Greatest Thing Since Sliced Bread"
+   }
+  ],
+  "title": "Wagtail demo bakery"
+ },
+ "a": {
+  "status": 200,
+  "lines": [
+   "Search results",
+   "You searched for “a”",
+   "Blog post:",
+   "Tracking Wild Yeast",
+   "Blog post:",
+   "Bread and Circuses",
+   "Blog post:",
+   "The Great Icelandic Baking Show",
+   "Blog post:",
+   "The Greatest Thing Since Sliced Bread",
+   "Blog post:",
+   "Desserts with Benefits"
+  ],
+  "items": [
+   {
+    "label": "Blog post: Tracking Wild Yeast",
+    "text": "Tracking Wild Yeast",
+    "href": "/blog/wild-yeast/",
+    "summary": "Blog post: Tracking Wild Yeast"
+   },
+   {
+    "label": "Blog post: Bread and Circuses",
+    "text": "Bread and Circuses",
+    "href": "/blog/bread-circuses/",
+    "summary": "Blog post: Bread and Circuses"
+   },
+   {
+    "label": "Blog post: The Great Icelandic Baking Show",
+    "text": "The Great Icelandic Baking Show",
+    "href": "/blog/icelandic-baking/",
+    "summary": "Blog post: The Great Icelandic Baking Show"
+   },
+   {
+    "label": "Blog post: The Greatest Thing Since Sliced Bread",
+    "text": "The Greatest Thing Since Sliced Bread",
+    "href": "/blog/sliced-bread/",
+    "summary": "Blog post: The Greatest Thing Since Sliced Bread"
+   },
+   {
+    "label": "Blog post: Desserts with Benefits",
+    "text": "Desserts with Benefits",
+    "href": "/blog/desserts-benefits/",
+    "summary": "Blog post: Desserts with Benefits"
+   }
+  ],
+  "title": "Wagtail demo bakery"
+ }
+}

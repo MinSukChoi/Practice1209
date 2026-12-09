@@ -1,0 +1,154 @@
+{
+ "fixture_p1": [
+  {
+   "text": "previous",
+   "href": null,
+   "classes": [
+    "disabled",
+    "page-item"
+   ]
+  },
+  {
+   "text": "1 (current)",
+   "href": null,
+   "classes": [
+    "active"
+   ]
+  },
+  {
+   "text": "next",
+   "href": null,
+   "classes": [
+    "disabled",
+    "page-item"
+   ]
+  }
+ ],
+ "p1": [
+  {
+   "text": "previous",
+   "href": null,
+   "classes": [
+    "disabled",
+    "page-item"
+   ]
+  },
+  {
+   "text": "1 (current)",
+   "href": null,
+   "classes": [
+    "active"
+   ]
+  },
+  {
+   "text": "2",
+   "href": "?page=&page=2",
+   "classes": [
+    "page-item"
+   ]
+  },
+  {
+   "text": "next",
+   "href": "?page=2",
+   "classes": [
+    "page-item"
+   ]
+  }
+ ],
+ "p2": [
+  {
+   "text": "previous",
+   "href": "?page=1",
+   "classes": [
+    "page-item"
+   ]
+  },
+  {
+   "text": "1",
+   "href": "?page=&page=1",
+   "classes": [
+    "page-item"
+   ]
+  },
+  {
+   "text": "2 (current)",
+   "href": null,
+   "classes": [
+    "active"
+   ]
+  },
+  {
+   "text": "next",
+   "href": null,
+   "classes": [
+    "disabled",
+    "page-item"
+   ]
+  }
+ ],
+ "p2_via_numbered_link": [
+  "Breads",
+  "We feature outlandishly delicious breads sourced from every continent (except Antarctica)",
+  "Extra bread 00",
+  "Bolani",
+  "Origin",
+  "Afghanistan",
+  "Type",
+  "Flatbread",
+  "Black bread",
+  "Origin",
+  "Scandinavia",
+  "Type",
+  "Rye bread",
+  "Bhakri",
+  "Origin",
+  "India Pakistan",
+  "Type",
+  "Unleavened Flatbread",
+  "Bazin",
+  "Origin",
+  "Libya",
+  "Type",
+  "Unleavened bread",
+  "Bammy",
+  "Origin",
+  "Jamaica",
+  "Type",
+  "Flatbread",
+  "Baguette",
+  "Origin",
+  "France",
+  "Type",
+  "Yeast bread",
+  "Bagel",
+  "Origin",
+  "Polish/Ashkenazi Jewish",
+  "Type",
+  "Yeast bread",
+  "Arepa",
+  "Origin",
+  "South America (Northern)",
+  "Type",
+  "Cornbread",
+  "Appam",
+  "Origin",
+  "India (Kerala) Sri Lanka",
+  "Type",
+  "Varies widely",
+  "Anpan",
+  "Origin",
+  "Japan",
+  "Type",
+  "Sweet bun",
+  "Anadama",
+  "Origin",
+  "United States (New England)",
+  "Type",
+  "Yeast bread",
+  "previous",
+  "1",
+  "2",
+  "(current)",
+  "next"
+ ]
+}

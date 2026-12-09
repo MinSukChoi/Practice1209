@@ -1,0 +1,19 @@
+{
+ "before": 0,
+ "/old-about": {
+  "status": 301,
+  "location": "/old-about/"
+ },
+ "/old-about/": {
+  "status": 301,
+  "location": "/about/"
+ },
+ "/old-away": {
+  "status": 301,
+  "location": "/old-away/"
+ },
+ "/not-a-redirect": {
+  "status": 301,
+  "location": "/not-a-redirect/"
+ }
+}

@@ -1,0 +1,6 @@
+{
+ "status": 200,
+ "disposition": "attachment; filename=\"sample.txt\"",
+ "body": "hello document",
+ "missing": 404
+}

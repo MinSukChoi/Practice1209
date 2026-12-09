@@ -1,0 +1,231 @@
+{
+ "pages": 31,
+ "images": 37,
+ "page_titles": [
+  [
+   1,
+   "Page",
+   "Root",
+   "/"
+  ],
+  [
+   2,
+   "HomePage",
+   "Welcome to the Wagtail Bakery!",
+   "/home/"
+  ],
+  [
+   3,
+   "BreadsIndexPage",
+   "Breads",
+   "/home/breads/"
+  ],
+  [
+   4,
+   "BreadPage",
+   "Anadama",
+   "/home/breads/anadama-bread/"
+  ],
+  [
+   4,
+   "BreadPage",
+   "Anpan",
+   "/home/breads/anpan/"
+  ],
+  [
+   4,
+   "BreadPage",
+   "Appam",
+   "/home/breads/appam-hoppers/"
+  ],
+  [
+   4,
+   "BreadPage",
+   "Arepa",
+   "/home/breads/arepa/"
+  ],
+  [
+   4,
+   "BreadPage",
+   "Bagel",
+   "/home/breads/bagel/"
+  ],
+  [
+   4,
+   "BreadPage",
+   "Baguette",
+   "/home/breads/baguette-french-stick-french-bread/"
+  ],
+  [
+   4,
+   "BreadPage",
+   "Bammy",
+   "/home/breads/bammy/"
+  ],
+  [
+   4,
+   "BreadPage",
+   "Bazin",
+   "/home/breads/bazin/"
+  ],
+  [
+   4,
+   "BreadPage",
+   "Bhakri",
+   "/home/breads/bhakri/"
+  ],
+  [
+   4,
+   "BreadPage",
+   "Black bread",
+   "/home/breads/black-bread/"
+  ],
+  [
+   4,
+   "BreadPage",
+   "Bolani",
+   "/home/breads/bolani/"
+  ],
+  [
+   3,
+   "LocationsIndexPage",
+   "Locations",
+   "/home/locations/"
+  ],
+  [
+   4,
+   "LocationPage",
+   "Hof",
+   "/home/locations/new-york/"
+  ],
+  [
+   4,
+   "LocationPage",
+   "Reykjavik",
+   "/home/locations/reykjavik/"
+  ],
+  [
+   4,
+   "LocationPage",
+   "Vik",
+   "/home/locations/london/"
+  ],
+  [
+   4,
+   "LocationPage",
+   "Selfoss",
+   "/home/locations/wellington/"
+  ],
+  [
+   4,
+   "LocationPage",
+   "Höfn",
+   "/home/locations/hofn/"
+  ],
+  [
+   4,
+   "LocationPage",
+   "Akranes",
+   "/home/locations/akranes/"
+  ],
+  [
+   3,
+   "BlogIndexPage",
+   "Blog",
+   "/home/blog/"
+  ],
+  [
+   4,
+   "BlogPage",
+   "Tracking Wild Yeast",
+   "/home/blog/wild-yeast/"
+  ],
+  [
+   4,
+   "BlogPage",
+   "Bread and Circuses",
+   "/home/blog/bread-circuses/"
+  ],
+  [
+   4,
+   "BlogPage",
+   "The Great Icelandic Baking Show",
+   "/home/blog/icelandic-baking/"
+  ],
+  [
+   4,
+   "BlogPage",
+   "The Joy of (Baking) Soda",
+   "/home/blog/joy-baking-soda/"
+  ],
+  [
+   4,
+   "BlogPage",
+   "The Greatest Thing Since Sliced Bread",
+   "/home/blog/sliced-bread/"
+  ],
+  [
+   4,
+   "BlogPage",
+   "Desserts with Benefits",
+   "/home/blog/desserts-benefits/"
+  ],
+  [
+   3,
+   "GalleryPage",
+   "Gallery",
+   "/home/gallery/"
+  ],
+  [
+   3,
+   "FormPage",
+   "Contact Us",
+   "/home/contact-us/"
+  ],
+  [
+   3,
+   "StandardPage",
+   "About",
+   "/home/about/"
+  ]
+ ],
+ "image_titles": [
+  "Afghan Bolani",
+  "Akranes",
+  "Anadama_bread",
+  "Appam",
+  "Arepa",
+  "Bagel",
+  "Baguette",
+  "Baking Soda",
+  "Bammies",
+  "Bazin",
+  "Bedouins",
+  "Belgian Waffle",
+  "Bhakri",
+  "Boston Cream Pie",
+  "Breads 1",
+  "Breads 2",
+  "Breads 3",
+  "Breads 4",
+  "Breads 5",
+  "Breads 6",
+  "Bunanpankatori",
+  "Glacier descending near Hof",
+  "Höfn from above",
+  "Image by Sverrir Thorolfsson",
+  "Image by Ævar Guðmundsson",
+  "Lightnin' Hopkins",
+  "Misc Breads",
+  "Muddy Waters",
+  "Old buildings above Vik",
+  "Olivia Ava",
+  "Roberta Johnson",
+  "Rye Bread",
+  "Sandwich Bread",
+  "Soda Bread",
+  "Sprint Crew",
+  "Yeast",
+  "Ølandshvedebrød"
+ ]
+}

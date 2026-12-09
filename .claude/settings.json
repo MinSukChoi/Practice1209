@@ -1,0 +1,52 @@
+{
+  "permissions": {
+    "defaultMode": "default",
+    "allow": [
+      "Edit(/notes/**)",
+      "Bash(git status*)",
+      "PowerShell(git status*)",
+      "Bash(git diff*)",
+      "PowerShell(git diff*)",
+      "Bash(git log*)",
+      "PowerShell(git log*)",
+      "Bash(git show*)",
+      "PowerShell(git show*)"
+    ],
+    "ask": [
+      "Edit(/requirements/**)",
+      "Edit(/.claude/**)",
+      "Bash(*pip install*)",
+      "PowerShell(*pip install*)",
+      "Bash(*pip3 install*)",
+      "PowerShell(*pip3 install*)",
+      "Bash(*-m venv*)",
+      "PowerShell(*-m venv*)",
+      "Bash(*virtualenv*)",
+      "PowerShell(*virtualenv*)",
+      "Bash(uv venv*)",
+      "PowerShell(uv venv*)"
+    ],
+    "deny": [
+      "Edit(/tests/expected/**)",
+      "Bash(git reset --hard*)",
+      "PowerShell(git reset --hard*)",
+      "Bash(git * reset --hard*)",
+      "PowerShell(git * reset --hard*)",
+      "Bash(git clean*)",
+      "PowerShell(git clean*)",
+      "Bash(git * clean *)",
+      "PowerShell(git * clean *)",
+      "Bash(rm *tests/expected*)",
+      "Bash(mv *tests/expected*)",
+      "Bash(cp *tests/expected*)",
+      "PowerShell(*Set-Content*expected*)",
+      "PowerShell(*Add-Content*expected*)",
+      "PowerShell(*Out-File*expected*)",
+      "PowerShell(*New-Item*expected*)",
+      "PowerShell(*Remove-Item*expected*)",
+      "PowerShell(*Copy-Item*expected*)",
+      "PowerShell(*Move-Item*expected*)",
+      "PowerShell(*Rename-Item*expected*)"
+    ]
+  }
+}

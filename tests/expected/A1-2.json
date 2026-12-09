@@ -1,0 +1,14 @@
+{
+ "button": true,
+ "button_label": "Mobile menu",
+ "button_target": "#main-navigation",
+ "target_exists": true,
+ "scripts": [
+  "jquery-1.12.4.min.js",
+  "bootstrap.min.js"
+ ],
+ "static_found": {
+  "jquery-1.12.4.min.js": true,
+  "bootstrap.min.js": true
+ }
+}

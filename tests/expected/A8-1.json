@@ -1,0 +1,77 @@
+{
+ "/about/": {
+  "status": 200,
+  "location": null,
+  "title": "Wagtail demo bakery About",
+  "lines": [
+   "About",
+   "Welcome to the Wagtail Demo Site!",
+   "If you've gotten this far, congratulations - you're running an instance of a killer content management system written for and on top of Django,",
+   "the framework for perfectionists with deadlines.",
+   "What does Wagtail get you that Django alone does not?",
+   "Focus on content creators/managers, rather than developers (but developer-friendly!)",
+   "\"Page-centric\" content modeling",
+   "Beautiful, modern, intuitive user interface optimized for content people",
+   "Super-powerful hierarchical content management (\"content trees\")",
+   "User- and group-based permissions system attached to content hierarchies",
+   "Flexible image resizing with a ton of image display helpers",
+   "Innovative \"",
+   "StreamFields",
+   "\" as an alternative to traditional \"anything goes\" rich text fields",
+   "Intuitive choosers for embedded Pages, Images, Documents and other content",
+   "Native integration with ElasticSearch to help you build powerful search features",
+   "Template tags to help create image renditions, smart links, and to navigate content trees",
+   "If you're new to Wagtail, there are two primary paths to learning:",
+   "The source code that powers this demo site",
+   "The official",
+   "tutorial"
+  ],
+  "links": [
+   [
+    "StreamFields",
+    "https://torchbox.com/blog/rich-text-fields-and-faster-horses/"
+   ],
+   [
+    "tutorial",
+    "https://docs.wagtail.org/en/stable/getting_started/index.html"
+   ]
+  ],
+  "images": [
+   "sprint_crew.width-500.jpg"
+  ]
+ },
+ "/gallery/": {
+  "status": 200,
+  "location": null,
+  "title": "Wagtail demo bakery Gallery",
+  "lines": [
+   "Gallery",
+   "Some of our best-baked images, from around the world.",
+   "Breads 1",
+   "Breads 2",
+   "Breads 3",
+   "Breads 4",
+   "Breads 5",
+   "Breads 6",
+   "Yeast",
+   "Bedouins",
+   "Ølandshvedebrød",
+   "Soda Bread",
+   "Sandwich Bread"
+  ],
+  "links": [],
+  "images": [
+   "breads1.2e16d0ba.fill-285x200-c100.jpg",
+   "breads2.2e16d0ba.fill-285x200-c100.jpg",
+   "breads3.2e16d0ba.fill-285x200-c100.jpg",
+   "breads4.2e16d0ba.fill-285x200-c100.jpg",
+   "bread5.2e16d0ba.fill-285x200-c100.jpg",
+   "bread6.2e16d0ba.fill-285x200-c100.jpg",
+   "yeast.2e16d0ba.fill-285x200-c100.jpg",
+   "Bedouins_making_bread.2e16d0ba.fill-285x200-c100.jpg",
+   "Olandshvedebrod_6082070226.2e16d0ba.fill-285x200-c100.jpg",
+   "soda_bread.2e16d0ba.fill-285x200-c100.jpg",
+   "sliced.2e16d0ba.fill-285x200-c100.jpg"
+  ]
+ }
+}
